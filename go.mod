@@ -9,7 +9,7 @@ require (
 	github.com/suzuki-shunsuke/slog-error v0.2.2
 	github.com/suzuki-shunsuke/slog-util v0.3.2
 	github.com/suzuki-shunsuke/urfave-cli-v3-util v0.2.4
-	github.com/urfave/cli/v3 v3.15.1
+	github.com/urfave/cli/v3 v3.15.2
 	github.com/zclconf/go-cty v1.19.0
 )
 
