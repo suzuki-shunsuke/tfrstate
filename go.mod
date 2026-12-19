@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.10.7
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/spf13/afero v1.16.1
 	github.com/suzuki-shunsuke/slog-error v0.2.2
 	github.com/suzuki-shunsuke/slog-util v0.3.2
